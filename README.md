@@ -12,7 +12,7 @@ O Verso é um aplicativo para Windows 11 que amplia a personalização das área
 
 ## Baixar o Verso
 
-[**⬇ Baixar Verso 0.1.72 Beta para Windows 11 (64 bits)**](https://github.com/Lombrilope/Verso-Releases/releases/download/beta-v0.1.72/Verso-Setup-0.1.72-win-x64.exe)
+[**⬇ Baixar Verso 0.1.73 Beta para Windows 11 (64 bits)**](https://github.com/Lombrilope/Verso-Releases/releases/download/beta-v0.1.73/Verso-Setup-0.1.73-win-x64.exe)
 
 [Ver todas as versões e notas de lançamento](https://github.com/Lombrilope/Verso-Releases/releases)
 
@@ -42,6 +42,7 @@ Verifique as novas versões e selecione o canal de distribuição diretamente pe
 - Salvar personalizações e configurações para reutilizá-las.
 - Acessar o painel do Verso pela bandeja do sistema.
 - Consultar e instalar novas versões diretamente pelo aplicativo.
+- Conhecer os recursos com um tutorial interativo, disponível também nas configurações.
 
 O Verso utiliza as áreas de trabalho nativas do Windows. Os recursos disponíveis podem variar conforme a versão do aplicativo e do sistema operacional.
 
