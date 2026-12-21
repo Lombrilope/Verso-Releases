@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/verso-logo.png" alt="Verso" width="640">
+</p>
+
 # Verso
 
 **Uma área de trabalho para cada parte da sua vida.**
@@ -13,6 +17,22 @@ O Verso é um aplicativo para Windows 11 que amplia a personalização das área
 [Ver todas as versões e notas de lançamento](https://github.com/Lombrilope/Verso-Releases/releases)
 
 Não é necessário criar uma conta no GitHub para baixar o instalador.
+
+## O Verso em funcionamento
+
+**Gerenciamento da área de trabalho**
+
+Organize atalhos e personalize os desktops virtuais do Windows.
+
+![Painel do Verso com a lista de desktops, atalhos e controles de personalização](images/verso-gerenciamento.png)
+
+**Configurações e atualizações**
+
+Verifique as novas versões e selecione o canal de distribuição diretamente pelo aplicativo.
+
+![Configurações do Verso 0.1.72, com o canal Beta e a opção de verificar atualizações](images/verso-atualizacoes.png)
+
+*Capturas reais da versão 0.1.72 Beta em execução no Windows 11.*
 
 ## O que você pode fazer com o Verso
 
